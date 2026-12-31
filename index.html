@@ -4,19 +4,19 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Val's Apps · VA3FOD</title>
-  <meta name="description" content="Free little apps and games, made by Val, VA3FOD. Science &amp; Math Adventure and The Boolean Machine Shop for kids, Șeptică, the classic Romanian card game, Purrfect Landing Solitaire with cats and airplanes, and RC Flight Log by Val.">
+  <meta name="description" content="Free little apps and games, made by Val, VA3FOD. Science &amp; Math Adventure and The Boolean Machine Shop for kids, Șeptică, the classic Romanian card game, Purrfect Landing Solitaire with cats and airplanes, RC Flight Log by Val, and Compass Cat for the Pixel Watch.">
   <meta name="author" content="Val, VA3FOD">
   <meta name="theme-color" content="#f6f3ee" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#121614" media="(prefers-color-scheme: dark)">
   <link rel="canonical" href="https://va3fod.github.io/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Val's Apps · VA3FOD">
-  <meta property="og:description" content="Free little apps and games, made by Val, VA3FOD. Science &amp; Math Adventure and The Boolean Machine Shop for kids, Șeptică, the classic Romanian card game, Purrfect Landing Solitaire with cats and airplanes, and RC Flight Log by Val.">
+  <meta property="og:description" content="Free little apps and games, made by Val, VA3FOD. Science &amp; Math Adventure and The Boolean Machine Shop for kids, Șeptică, the classic Romanian card game, Purrfect Landing Solitaire with cats and airplanes, RC Flight Log by Val, and Compass Cat for the Pixel Watch.">
   <meta property="og:url" content="https://va3fod.github.io/">
   <meta property="og:locale" content="en_CA">
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="Val's Apps · VA3FOD">
-  <meta name="twitter:description" content="Free little apps and games, made by Val, VA3FOD. Science &amp; Math Adventure and The Boolean Machine Shop for kids, Șeptică, the classic Romanian card game, Purrfect Landing Solitaire with cats and airplanes, and RC Flight Log by Val.">
+  <meta name="twitter:description" content="Free little apps and games, made by Val, VA3FOD. Science &amp; Math Adventure and The Boolean Machine Shop for kids, Șeptică, the classic Romanian card game, Purrfect Landing Solitaire with cats and airplanes, RC Flight Log by Val, and Compass Cat for the Pixel Watch.">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231b4d3e'/%3E%3Ctext x='32' y='46' text-anchor='middle' font-family='Georgia,serif' font-size='38' font-weight='700' fill='%23f4e6c3'%3EV%3C/text%3E%3C/svg%3E">
   <style>
     :root {
@@ -213,6 +213,15 @@
     }
     @media (min-width: 700px) {
       .card-shot { aspect-ratio: auto; height: 104px; object-fit: cover; object-position: 50% 30%; }
+    }
+    img.card-shot.watch {
+      object-fit: contain;
+      object-position: center;
+      background: #111;
+      aspect-ratio: 5 / 4;
+    }
+    @media (min-width: 700px) {
+      img.card-shot.watch { height: 220px; aspect-ratio: auto; object-fit: contain; }
     }
     .shots img {
       width: 100%;
@@ -424,6 +433,19 @@
         <h2>2¹⁶ Ascent</h2>
         <p>A 5×5 puzzle in the style of 2048. Merge tiles all the way to 65,536 (2¹⁶). It works on your phone or computer.</p>
         <span class="open">Open the game <span aria-hidden="true">→</span></span>
+      </a>
+      <a class="card" href="https://github.com/va3fod/compass_cat" target="_blank" rel="noopener">
+        <svg class="icon" viewBox="0 0 48 48" aria-hidden="true">
+          <rect width="48" height="48" rx="12" fill="#1b4d3e"/>
+          <circle cx="24" cy="24" r="13" fill="none" stroke="#f4e6c3" stroke-width="2"/>
+          <path d="M24 8.5v3.2M24 36.3v3.2M8.5 24h3.2M36.3 24h3.2" stroke="#f4e6c3" stroke-width="1.6" stroke-linecap="round"/>
+          <path d="M24 13.5l3.6 9.2-3.6 1.8-3.6-1.8z" fill="#e11d48"/>
+          <path d="M24 34.5l-3.6-9.2 3.6-1.8 3.6 1.8z" fill="#f4e6c3"/>
+        </svg>
+        <img class="card-shot watch" src="images/compass-cat.jpg" width="1400" height="1136" alt="Compass Cat on a Pixel Watch during a commercial flight, showing 376 km/h." loading="lazy" decoding="async">
+        <h2>Compass Cat</h2>
+        <p>A compass for the Pixel Watch. Turn the crown for a course, see magnetic and true north together, and read live GPS speed and altitude.</p>
+        <span class="open">View on GitHub <span aria-hidden="true">→</span></span>
       </a>
     </main>
     <aside class="support" aria-labelledby="support-title">
