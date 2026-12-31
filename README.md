@@ -1,4 +1,4 @@
-# Val’s Apps · VA3FOD
+# Val’s Apps
 
 This is the public landing page for Val’s apps, at [https://va3fod.github.io/](https://va3fod.github.io/).
 
@@ -13,4 +13,4 @@ This is the public landing page for Val’s apps, at [https://va3fod.github.io/]
 
 The live page is always `index.html` in this repository. GitHub Pages is served from the `main` branch root.
 
-Made by Val, VA3FOD.
+Made by Val.
